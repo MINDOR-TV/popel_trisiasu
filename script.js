@@ -155,7 +155,7 @@ const homePopupData = {
       { name: "Celeana Dawnshield", url: "postavy/celeana/character.html", banner: "assets/home-banners/celeana.webp" },
       { name: "Ofélie", url: "postavy/ofelie/character.html", banner: "assets/home-banners/ofelie.webp" },
       { name: "Thalor", url: "postavy/thalor/character.html", banner: "assets/home-banners/thalor.webp" },
-      { name: "Throndar", url: "postavy/throndar/throndar.html", banner: "postavy/throndar/images/throndar_bg.png" }
+      { name: "Throndar", url: "postavy/throndar/throndar.html", banner: "assets/home-banners/throndar.webp" }
     ]
   },
   mapy: {
