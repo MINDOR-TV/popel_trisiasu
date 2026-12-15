@@ -54,7 +54,8 @@ const menuData = {
     { name: "Bogdan", url: "https://mindor-tv.github.io/popel_trisiasu/postavy/bogdan/character.html" },
     { name: "Celeana Dawnshield", url: "https://mindor-tv.github.io/popel_trisiasu/postavy/celeana/character.html" },
     { name: "Ofélie", url: "https://mindor-tv.github.io/popel_trisiasu/postavy/ofelie/character.html" }, 
-    { name: "Thalor", url: "https://mindor-tv.github.io/popel_trisiasu/postavy/thalor/character.html" }
+    { name: "Thalor", url: "https://mindor-tv.github.io/popel_trisiasu/postavy/thalor/character.html" },
+    { name: "Throndar", url: "https://mindor-tv.github.io/popel_trisiasu/postavy/throndar/throndar.html" }
   ],
   "Mapy": [
     { name: "Oblagun", url: "https://mindor-tv.github.io/popel_trisiasu/mapy/oblagun.html" },
@@ -153,7 +154,8 @@ const homePopupData = {
       { name: "Bogdan", url: "postavy/bogdan/character.html", banner: "assets/home-banners/bogdan.webp" },
       { name: "Celeana Dawnshield", url: "postavy/celeana/character.html", banner: "assets/home-banners/celeana.webp" },
       { name: "Ofélie", url: "postavy/ofelie/character.html", banner: "assets/home-banners/ofelie.webp" },
-      { name: "Thalor", url: "postavy/thalor/character.html", banner: "assets/home-banners/thalor.webp" }
+      { name: "Thalor", url: "postavy/thalor/character.html", banner: "assets/home-banners/thalor.webp" },
+      { name: "Throndar", url: "postavy/throndar/throndar.html", banner: "postavy/throndar/images/throndar_bg.png" }
     ]
   },
   mapy: {
